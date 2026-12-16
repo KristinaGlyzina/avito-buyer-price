@@ -1,0 +1,10 @@
+data/
+*.csv
+artifacts/
+model/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+.idea/
